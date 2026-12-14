@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Haftalik dars jadvali</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>📚 Haftalik dars jadvali</h1>
+
+    <div class="toolbar">
+        <button id="viewBtn" class="active">👁 Ko‘rish</button>
+        <button id="editBtn">✏️ Tahrirlash</button>
+        <button id="saveBtn" class="save-btn">💾 Saqlash</button>
+    </div>
+
+    <div id="modeText" class="mode-text">Ko‘rish rejimi</div>
+
+    <div class="desktop-schedule">
+        <table id="scheduleTable">
+            <thead>
+                <tr>
+                    <th>Para</th>
+                    <th>Dushanba</th>
+                    <th>Seshanba</th>
+                    <th>Chorshanba</th>
+                    <th>Payshanba</th>
+                    <th>Juma</th>
+                    <th>Shanba</th>
+                </tr>
+            </thead>
+            <tbody id="scheduleBody"></tbody>
+        </table>
+    </div>
+
+    <div class="mobile-schedule">
+        <div class="mobile-day-header">
+            <button id="prevDay" class="day-button">‹</button>
+            <div class="day-title-box">
+                <div id="mobileDayName" class="day-name">DUSHANBA</div>
+                <div id="dayCounter" class="day-counter">1 / 6</div>
+            </div>
+            <button id="nextDay" class="day-button">›</button>
+        </div>
+        <div id="mobileLessons"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

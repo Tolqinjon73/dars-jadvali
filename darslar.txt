@@ -1,0 +1,16 @@
+3-0=Veb tizimlar (maruza) ATT Masofaviy 3-kurs
+3-1=Veb tizimlar (Lab) ATT Masofaviy 301
+5-1=Veb dizayn (Amaliy) KI Kunduzgi 301-guruh
+6-1=Veb dizayn (Amaliy) KI Kunduzgi 301-guruh
+1-3=SSAT maruza
+2-3=Dizayn maruza
+3-3=SSAT amaliy
+4-3=Dizayn amaliy1
+2-4=Dizayn amaliy2
+5-4=Veb tizimlar (maruza) ATT Kunduzgi 3-kurs
+6-4=Veb dizayn (maruza) KI Kunduzgi 3-kurs
+4-5=Veb tizimlar (Lab) ATT 301
+5-5=Veb tizimlar (Lab) ATT 302
+2-1=Veb tizimlar (Lab) ATT Masofaviy 302
+5-2=Veb tizimlar (Lab) ATT 302
+6-0=Veb tizimlar (Lab) ATT 301

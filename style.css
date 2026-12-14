@@ -1,0 +1,231 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f3f6fb;
+    color: #1f2937;
+}
+
+.container {
+    max-width: 1500px;
+    margin: 25px auto;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.toolbar {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 12px;
+    flex-wrap: wrap;
+}
+
+button {
+    border: none;
+    padding: 11px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #e5e7eb;
+    font-size: 15px;
+}
+
+button:hover {
+    opacity: .9;
+}
+
+button.active {
+    background: #2563eb;
+    color: white;
+}
+
+.save-btn {
+    background: #16a34a;
+    color: white;
+}
+
+.mode-text {
+    text-align: center;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.desktop-schedule {
+    display: block;
+    overflow-x: auto;
+}
+
+#scheduleTable {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 5px 20px rgba(0,0,0,.08);
+}
+
+#scheduleTable th,
+#scheduleTable td {
+    border: 1px solid #d1d5db;
+    padding: 10px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+#scheduleTable th {
+    background: #1d4ed8;
+    color: white;
+    min-width: 150px;
+}
+
+#scheduleTable th:first-child {
+    min-width: 145px;
+}
+
+#scheduleTable td:first-child {
+    background: #f8fafc;
+    font-weight: 600;
+}
+
+.lesson-number {
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.lesson-time {
+    font-size: 13px;
+    color: #64748b;
+}
+
+.schedule-input {
+    width: 100%;
+    min-height: 75px;
+    resize: vertical;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    padding: 9px;
+    font: inherit;
+}
+
+.lesson-content {
+    min-height: 55px;
+    white-space: pre-wrap;
+    word-break: break-word;
+}
+
+#scheduleTable td.filled-cell {
+    background: #dcfce7;
+    color: #166534;
+    font-weight: 600;
+}
+
+.mobile-schedule {
+    display: none;
+}
+
+@media (max-width: 700px) {
+    .container {
+        margin: 10px auto;
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    .desktop-schedule {
+        display: none;
+    }
+
+    .mobile-schedule {
+        display: block;
+    }
+
+    .mobile-day-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        margin-bottom: 15px;
+    }
+
+    .day-button {
+        width: 48px;
+        height: 48px;
+        padding: 0;
+        font-size: 30px;
+        background: #2563eb;
+        color: white;
+    }
+
+    .day-title-box {
+        flex: 1;
+        text-align: center;
+    }
+
+    .day-name {
+        font-size: 22px;
+        font-weight: 800;
+    }
+
+    .day-counter {
+        margin-top: 4px;
+        font-size: 13px;
+        color: #64748b;
+    }
+
+    .mobile-lesson-card {
+        background: white;
+        border-radius: 12px;
+        margin-bottom: 12px;
+        padding: 14px;
+        box-shadow: 0 3px 12px rgba(0,0,0,.08);
+        border-left: 5px solid #cbd5e1;
+    }
+
+    .mobile-lesson-card.filled-card {
+        background: #dcfce7;
+        border-left-color: #16a34a;
+    }
+
+    .mobile-lesson-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 10px;
+        padding-bottom: 10px;
+        border-bottom: 1px solid #e5e7eb;
+    }
+
+    .mobile-lesson-number {
+        font-weight: 800;
+    }
+
+    .mobile-lesson-time {
+        font-size: 13px;
+        color: #64748b;
+        text-align: right;
+    }
+
+    .mobile-lesson-content {
+        padding-top: 12px;
+        min-height: 45px;
+        white-space: pre-wrap;
+        word-break: break-word;
+    }
+
+    .mobile-lesson-card.filled-card .mobile-lesson-content {
+        color: #166534;
+        font-weight: 600;
+    }
+
+    .mobile-lesson-content.empty {
+        color: #94a3b8;
+        font-style: italic;
+    }
+}
